@@ -1,0 +1,33 @@
+.data
+TAMANHO: 64
+NOTAS: 67,300,67,150,69,150,71,300,69,150,67,150,65,400,65,200,67,300,67,150,69,150,71,300,72,150,71,150,69,600,67,300,69,300,71,300,72,150,71,150,69,300,67,300,65,300,64,150,65,150,67,600,67,300,69,300,71,400,72,200,74,300,72,150,71,150,69,300,71,150,72,150,74,400,72,200,71,300,69,300,67,300,65,150,64,150,62,300,64,300,65,600,69,300,71,300,72,300,71,150,69,150,67,300,69,150,67,150,65,400,67,200,69,300,71,300,72,600,74,300,72,300,71,400,69,200,67,900
+.text
+	
+MUSICA:	la s0,TAMANHO		# define o endereço do número de notas
+	lw s1,0(s0)		# le o numero de notas
+	la s0,NOTAS		# define o endereço das notas
+	li t0,0			# zera o contador de notas
+	li a2,88		# define o instrumento
+	li a3,100		# define o volume
+LOOP:	beq t0,s1, FIM_MUSICA	# contador chegou no final? então vá para FIM
+	lw a0,0(s0)		# le o valor da nota
+	lw a1,4(s0)		# le a duracao da nota
+	li a7,31		# define a chamada de syscall
+	ecall			# toca a nota
+	mv a0,a1		# passa a duração da nota para a pausa
+	li a7,32		# define a chamada de syscall 
+	ecall			# realiza uma pausa de a0 ms
+	addi s0,s0,8		# incrementa para o endereço da próxima nota
+	addi t0,t0,1		# incrementa o contador de notas
+	j LOOP			# volta ao loop
+	
+FIM_MUSICA:
+	li a0, 0
+	li a1, 0
+	li a2, 0
+	li a3, 0
+	li t0, 0
+	li s0, 0
+	li s1, 0
+	# reseta as variáveis e continua a vida
+	ret
