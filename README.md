@@ -1,4 +1,4 @@
-# ⚔️🐺 The Legend of Paysandu — Jogo Estilo Zelda em Assembly RISC-V
+# The Legend of Paysandu — Jogo Estilo Zelda em Assembly RISC-V
 
 <p align="center">
   <img src="https://img.shields.io/badge/Arquitetura-RISC--V%20(RV32IM)-blue?style=for-the-badge" alt="RISC-V RV32IM" />
@@ -17,8 +17,6 @@ Projeto desenvolvido para a disciplina de **Introdução aos Sistemas Computacio
 
 ---
 
-## 📸 Screenshots
-
 | Caverna Secreta (Espada) | Fase 1 — Combate na Rua |
 | :---: | :---: |
 | <img src="assets/caverna.png" alt="Caverna da Espada" width="380" /> | <img src="assets/combate_rua.png" alt="Combate na Rua" width="380" /> |
@@ -29,7 +27,7 @@ Projeto desenvolvido para a disciplina de **Introdução aos Sistemas Computacio
 
 ---
 
-## 🎮 Gameplay e Progressão
+## Gameplay
 
 O jogo é estruturado em múltiplos cenários interconectados por zonas de transição, exigindo exploração e combate para avançar:
 
@@ -49,7 +47,7 @@ O jogo é estruturado em múltiplos cenários interconectados por zonas de trans
 
 ---
 
-## 🕹️ Controles
+## Controles
 
 | Tecla | Ação |
 | :---: | :--- |
@@ -65,7 +63,7 @@ O jogo é estruturado em múltiplos cenários interconectados por zonas de trans
 
 ---
 
-## ⚙️ Arquitetura e Destaques Técnicos
+## Arquitetura e Destaques Técnicos
 
 Implementar um jogo interativo em tempo real diretamente em Assembly RISC-V exigiu soluções de baixo nível para gráficos, entrada e áudio:
 
@@ -83,7 +81,7 @@ Implementar um jogo interativo em tempo real diretamente em Assembly RISC-V exig
 
 ---
 
-## 🚀 Como Executar
+## Como Executar
 
 O repositório já inclui os dois simuladores compatíveis prontos para uso: **FPGRARS** (recomendado pela alta performance) e **RARS Customizado (UnB)**.
 
@@ -151,7 +149,7 @@ Assembly-RISCV/
 
 ---
 
-## 👥 Autores
+## Autores
 
 Projeto desenvolvido por estudantes de **Ciência da Computação — Universidade de Brasília (UnB)**:
 
